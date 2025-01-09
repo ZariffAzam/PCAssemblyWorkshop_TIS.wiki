@@ -16,4 +16,5 @@ Teamwork makes the dream work
 City skyline (motherboard version)
 ![image](https://github.com/user-attachments/assets/02310c3d-0c24-4a8d-b98a-435b4780293c)
 
+![image](https://github.com/user-attachments/assets/334ba79e-533e-47f0-b76a-7bc32c2631c1)
 
